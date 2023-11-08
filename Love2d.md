@@ -14,6 +14,7 @@ func Draw(): pass
 
 You can import love2d function in other script with it:
 ```
+extends Node2d
 var love = get_node(".")
 var img = love.graphics_newImage("test.png")
 ```
