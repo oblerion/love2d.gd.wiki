@@ -11,6 +11,7 @@ func Update(delta): pass
 func Draw(): pass
 
 ```
+main.gd is derivate of Love2d, it need to initialize Load,Update,Draw function
 
 You can import love2d function in other script with it:
 ```
