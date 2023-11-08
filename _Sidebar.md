@@ -1,2 +1,2 @@
 ## API
-### (Love2d class)[Love2d]
+### [Love2d class](Love2d)
